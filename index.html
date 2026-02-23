@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>role·map — real‑world roadmaps</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div id="nameSection" class="name-card">
+      <h2>✧･ﾟ: Edu's World ✧･ﾟ</h2>
+      <p>your personalized, real‑world roadmap</p>
+      <input type="text" id="nameInput" placeholder="what should we call you?" autocomplete="off">
+      <button id="submitName"><i class="fas fa-paper-plane"></i> start journey</button>
+    </div>
+
+    <div id="mainDashboard" class="hidden">
+      <header class="greeting">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+          <div>
+            <h1>Hello, <span id="userNameDisplay">friend</span>!</h1>
+            <p>pick a role — we'll show you the real‑world path</p>
+          </div>
+          <div style="display: flex; gap: 0.5rem; align-items: center;">
+            <button id="darkModeToggle" class="dark-mode-btn" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+          </div>
+        </div>
+      </header>
+
+      <div class="category-tabs" id="categoryTabs"></div>
+
+      <div class="roles-box">
+        <h2><i class="fas fa-compass" style="color:#2f4172;"></i> explore careers</h2>
+        <div class="roles-grid" id="rolesGrid"></div>
+      </div>
+
+      <div class="details-box" id="detailsBox">
+        <div class="placeholder-details">
+          <i class="fas fa-hand-pointer"></i>
+          <p>tap any role above to see real‑world fundamentals, topics & projects</p>
+        </div>
+      </div>
+      <footer>© role·map — designed for dreamers & builders</footer>
+    </div>
+  </div>
+
+  <!-- AI Chatbot Widget -->
+  <div id="chatWidget" class="chat-widget">
+    <!-- Chat Toggle Button -->
+    <div id="chatToggle" class="chat-toggle">
+      <i class="fas fa-robot"></i>
+      <span class="chat-tooltip">AI Chat</span>
+    </div>
+    
+    <!-- Chat Window -->
+    <div id="chatWindow" class="chat-window chat-hidden">
+      <!-- Header -->
+      <div class="chat-header">
+        <span><i class="fas fa-robot"></i> AI Career Mentor</span>
+        <button id="closeChat" class="close-chat"><i class="fas fa-times"></i></button>
+      </div>
+      
+      <!-- Messages -->
+      <div id="chatMessages" class="chat-messages">
+        <div class="message bot-message">
+          <i class="fas fa-robot"></i>
+          <p>Hi! I'm your AI Career Mentor. Ask me about any career - I have information on 60+ roles!</p>
+        </div>
+      </div>
+      
+      <!-- Input Area -->
+      <div class="chat-input-area">
+        <input type="text" id="chatInput" placeholder="Ask about any career...">
+        <button id="micBtn" class="mic-btn"><i class="fas fa-microphone"></i></button>
+        <button id="sendChatBtn" class="send-btn"><i class="fas fa-paper-plane"></i></button>
+      </div>
+      
+      <!-- Footer Controls -->
+      <div class="chat-controls">
+        <button id="speakToggle" class="speak-toggle"><i class="fas fa-volume-up"></i> Voice</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+</html>
